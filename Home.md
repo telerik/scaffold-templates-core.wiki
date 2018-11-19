@@ -17,3 +17,4 @@ In order to install the scaffold templates from this repository just copy the **
 
 
 
+![alt text](./2018-11-19_0849.png)
